@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #4F46E5;
+  --primary-fg: #FFFFFF;
+  --background: #F9FAFB;
+  --surface: #FFFFFF;
+  --surface-alt: #F3F4F6;
+  --text: #1F2937;
+  --text-muted: #6B7280;
+  --accent: #06B6D4;
+  --error: #ef4444;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --border: #D1D5DB;
+}
+
+body {
+  background-color: #F9FAFB;
+  color: #1F2937;
+  font-family: Inter, system-ui, sans-serif;
+  margin: 0;
+}

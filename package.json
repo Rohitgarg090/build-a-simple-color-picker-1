@@ -1,0 +1,17 @@
+{
+  "name": "simple-color-picker-root",
+  "version": "1.0.0",
+  "description": "Root package.json for the Simple Color Picker application.",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "start:frontend": "npm run dev --workspace=frontend",
+    "install:all": "npm install && npm install --workspace=frontend",
+    "dev": "npm run start:frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
